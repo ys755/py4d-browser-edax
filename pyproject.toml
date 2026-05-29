@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "py4d-browser-edax"
+version = "0.1.0"
+description = "py4d-browser plugin for loading EDAX TSL UP1/UP2 EBSD pattern files"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Yu-Tsun Shao", email = "yutsunsh@usc.edu" }]
+requires-python = ">=3.9"
+dependencies = ["py4d-browser"]
+keywords = ["EBSD", "EDAX", "TSL", "py4d-browser", "electron microscopy"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.urls]
+Homepage = "https://github.com/yu-tsun-shao/py4d-browser-edax"
+"Bug Tracker" = "https://github.com/yu-tsun-shao/py4d-browser-edax/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = true
