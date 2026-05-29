@@ -20,8 +20,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yu-tsun-shao/py4d-browser-edax"
-"Bug Tracker" = "https://github.com/yu-tsun-shao/py4d-browser-edax/issues"
+Homepage = "https://github.com/ys755/py4d-browser-edax"
+"Bug Tracker" = "https://github.com/ys755/py4d-browser-edax/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
